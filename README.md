@@ -8,7 +8,7 @@ An entry for the make.fun competition "Green Tests, Nothing Works: The Excuse Co
 
 Our line:
 
-> The tests all pass — I ran them in the one environment where the app works: the tests themselves.
+> All 214 tests pass — I just never wrote one that checks whether the app actually does anything.
 
 ## Run it
 
